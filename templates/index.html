@@ -1,0 +1,45 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <a href="{{ url_for('add') }}" class="anch">+Add New Record</a>
+</div>
+<table class="tablei">
+    <tr class="tri">
+        <th>Borrow ID</th>
+        <th>Student ID</th>
+        <th>Email</th>
+        <th>Book Title</th>
+        <th>Author</th>
+        <th>Borrow Date</th>
+        <th>Return Date</th>
+        <th>Action</th>
+    </tr>
+    {% if records %}
+        {% for borrow, student, book in records %}
+            <tr class="tri">
+                <td>{{ borrow.borrow_id }}</td>
+                <td>{{ student.name }}</td>
+                <td>{{ student.email }}</td>
+                <td>{{ book.title }}</td>
+                <td>{{ book.author }}</td>
+                <td>{{ borrow.borrow_date }}</td>
+                <td>{{ borrow.return_date }}</td>
+                <td>  
+                    <a href="{{ url_for('edit',borrow_id=borrow.borrow_id) }}" class="edit-btn">Edit</a>
+                    <a href="{{ url_for('delete',borrow_id=borrow.borrow_id) }}" class="delete-btn">Delete</a>
+                </td>
+            </tr>
+        {% endfor %}
+    {% else %}
+            <tr class="tri">
+                <td colspan="8">No Record Found</td>
+            </tr>
+    {% endif %}
+    
+</table>
+
+
+
+{% endblock %}

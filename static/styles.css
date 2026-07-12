@@ -1,0 +1,109 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(245, 240, 240);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav{
+    background-color: rgb(75, 75, 211);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 7px 7px 0 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    margin: 0;
+}
+nav ul h2{
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-top: 0;
+    color: aliceblue;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: rgb(210, 221, 231);
+}
+h1{
+    text-align: center;
+}
+.form{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    box-sizing: border-box;
+    
+}
+fieldset{
+    background-color: rgb(225, 221, 217);
+    border-radius: 10px;
+    min-width: 0;
+    border: none;
+}
+.form2 label{
+    margin-left: 20px;
+}
+button{
+    display: block;
+    margin:30px 20px;
+    padding: 12px ;
+    background-color: rgb(49, 143, 49);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 3s;
+}
+button:hover{
+    background-color: rgb(104, 154, 70);
+}
+
+/*
+    This is for the index page
+*/
+.container{
+    margin: 10px;
+    padding: 20px;
+}
+.anch{
+color: green;
+font-size: 20px;
+}
+
+.tablei{
+    margin: auto;
+    width: 90%;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.tri td{
+    text-align: center;
+}
+.tri th{
+    background-color: rgb(103, 170, 228);
+}
+
+.tablei tr:hover{
+    background:rgb(230, 230, 234)
+}
+.tablei tr:nth-child(even){
+    background: antiquewhite;
+}
+.edit-btn{
+    color: rgb(45, 181, 54);
+}
+.delete-btn{
+    color: red;
+}
